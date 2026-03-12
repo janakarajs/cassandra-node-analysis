@@ -39,7 +39,7 @@ CASSANDRA_HOST=192.168.1.100 ./cassandra_node_analysis.sh
 CASSANDRA_PORT=9043 ./cassandra_node_analysis.sh
 
 # Custom nodetool path
-NODETOOL_PATH=/opt/cassandra/bin/nodetool ./cassandra_node_analysis.sh
+NODETOOL_PATH=/usr/bin/nodetool ./cassandra_node_analysis.sh
 ```
 
 ## Configuration Options
